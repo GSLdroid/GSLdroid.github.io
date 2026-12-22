@@ -282,6 +282,14 @@ a.logo {
     color: #475569;
 }
 
+/* Three audience cards: keep one row on wide screens, stack on narrower ones
+   so no card is left alone in a two-column row. */
+@media (max-width: 780px) {
+    .audience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Contact */
 .contact-info {
     text-align: center;
